@@ -17,7 +17,7 @@
         <!-- Spring Boot's BOM does not manage Bouncy Castle, so the version is pinned here
              rather than floating. It is a cryptography provider: an unpinned version is one
              transitive upgrade away from changing how passwords hash. -->
-        <bouncycastle.version>1.86</bouncycastle.version>
+        <bouncycastle.version>1.87</bouncycastle.version>
         <!-- The version openapi-request-validator-core 3.0.0 is built against; see the
              dependency below for why it is overridden on this module only. -->
         <networknt-json-schema.version>2.0.8</networknt-json-schema.version>
