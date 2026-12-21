@@ -67,7 +67,7 @@
         <thumbnailator.version>0.4.21</thumbnailator.version>
         <!-- Security patch overrides of versions the Spring Boot 4.1.0 BOM manages (step 28).
              Used by the explicit dependencyManagement entries below; see the comment there. -->
-        <tomcat.version>11.0.27</tomcat.version>
+        <tomcat.version>11.0.29</tomcat.version>
         <httpcore5.version>5.4.4</httpcore5.version>
         <httpclient5.version>5.6.5</httpclient5.version>
         <!-- Trivy CVE-2026-89407/-89425/-68497/-91776/-91777: Jackson 2.21.5 / 3.1.5 in the image. -->
